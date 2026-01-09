@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\bin\Debug\net10.0\Semana5ESD.exe
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\bin\Debug\net10.0\Semana5ESD.deps.json
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\bin\Debug\net10.0\Semana5ESD.runtimeconfig.json
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\bin\Debug\net10.0\Semana5ESD.dll
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\bin\Debug\net10.0\Semana5ESD.pdb
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\Semana5ESD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\Semana5ESD.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\Semana5ESD.AssemblyInfo.cs
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\Semana5ESD.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\Semana5ESD.dll
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\refint\Semana5ESD.dll
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\Semana5ESD.pdb
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\Semana5ESD.genruntimeconfig.cache
+C:\Users\LENOVO\Documents\C#Proyectos\Semana5ESD\obj\Debug\net10.0\ref\Semana5ESD.dll
